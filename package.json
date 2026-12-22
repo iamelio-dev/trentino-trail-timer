@@ -1,0 +1,15 @@
+{
+  "name": "trentino-trail-timer",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fonts": "node scripts/fonts.mjs",
+    "build": "node scripts/fonts.mjs && node scripts/build.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "geotiff": "^3.0.5",
+    "pngjs": "^7.0.0",
+    "three": "^0.188.0"
+  }
+}

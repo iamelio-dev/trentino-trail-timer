@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="theme-color" content="#000000"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trentino Trail Timer</title><style>/*CSS*/</style></head>
+<body>
+<main id="app" class="intro">
+  <div id="stage"><canvas id="c" tabindex="0" aria-label="3D map of Trentino. Arrow keys move it; use the search to reach any trail."></canvas><p id="fail" hidden>This model needs WebGL, which is turned off or unavailable in this browser. Turn on hardware acceleration and reload.</p><button id="meet" aria-label="See the hiker up close"></button><div id="tags"></div><p id="name" hidden></p>
+    <button id="side" aria-label="Sidebar" aria-expanded="true"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4.5" width="18" height="15" rx="1.5"/><path d="M9.5 4.5v15"/><path class="arrow" d="M16.5 9.5 14 12l2.5 2.5"/></svg></button><div id="nav"><p id="hint"><span class="m">Drag to move, scroll to zoom, right-drag to tilt</span><span class="t">Drag to move, pinch to zoom, two fingers to tilt</span></p><button id="home" hidden>Show whole region</button><button id="names" aria-label="City names" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20.5h18M5 20.5V9.5h6v11M11 20.5v-17h8v17M8 13v.01M8 16.5v.01M15 7.5v.01M15 11.5v.01M15 15.5v.01"/><path class="cut" d="M3 3l18 18"/></svg></button><button id="zout" aria-label="Zoom out">−</button><button id="zin" aria-label="Zoom in">+</button></div></div>
+  <div id="shade"></div>
+  <section id="picker" aria-label="Trails">
+    <h1>Trentino</h1>
+    <div id="find"><label for="q">Find a trail</label><input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Tuckett, Lagorai, 318"><p id="count" role="status"></p></div>
+    <ul id="list"></ul>
+    <div id="foot"><fieldset id="pace"><legend>Walking pace</legend><div class="tabs">
+      <label><input type="radio" name="pace" value="1.25"><span>Relaxed</span></label>
+      <label><input type="radio" name="pace" value="1" checked><span>Steady</span></label>
+      <label><input type="radio" name="pace" value="0.8"><span>Fast</span></label></div></fieldset>
+    <p class="credit">Trails, official times and place names © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. Elevation: Copernicus DEM GLO-30, © DLR 2010–2014, © Airbus 2014–2018, provided under Copernicus by the EU and ESA. Times are estimates, not for navigation.</p></div>
+  </section>
+  <section id="hike" aria-label="Hike" inert>
+    <p id="clock" role="timer"></p>
+    <h2 id="hname"></h2>
+    <p class="now"><span id="of"></span><span id="hkm"></span><span id="halt"></span></p>
+    <svg id="prof" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path id="pbg"/><clipPath id="clip"><rect id="crect" x="0" y="0" width="0" height="100"/></clipPath><path id="pfg" clip-path="url(#clip)"/></svg>
+    <button id="follow" aria-label="Back to the hiker" title="Back to the hiker" inert><svg class="far" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 19 9.5 6l4.2 7.6L16 10l5.5 9Z"/></svg><svg class="aim" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="6.5"/><path d="M12 2v3.5M12 18.5V22M2 12h3.5M18.5 12H22"/><circle class="dot" cx="12" cy="12" r="2.2"/></svg></button>
+    <div class="acts"><button id="hout" aria-label="Zoom out">−</button><button id="hin" aria-label="Zoom in">+</button><button id="play">Pause</button><button id="end">End hike</button></div>
+  </section>
+</main>
+<!--DATA--><script type="module">/*JS*/</script></body></html>
